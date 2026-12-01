@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Bio 100 — Board Prep</title>
+<style>
+:root{--bg:#f0fdf4;--surface:#fff;--surface-2:#ecfdf5;--text:#064e3b;--muted:#047857;--border:#d1fae5;--primary:#059669;--primary-dark:#047857;--primary-soft:#a7f3d0;--success:#10b981;--danger:#ef4444;--shadow:0 1px 3px rgba(6,78,59,.08);--shadow-lg:0 10px 25px rgba(6,78,59,.12);--radius:14px;--nav-h:64px}
+[data-theme="dark"]{--bg:#022c22;--surface:#064e3b;--surface-2:#0f766e;--text:#f0fdf4;--muted:#6ee7b7;--border:#0f766e;--primary:#10b981;--primary-dark:#059669;--primary-soft:#064e3b;--shadow:0 1px 3px rgba(0,0,0,.4);--shadow-lg:0 10px 25px rgba(0,0,0,.5)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{margin:0 0 .5rem;line-height:1.25}h1{font-size:1.5rem}h2{font-size:1.25rem}h3{font-size:1.05rem}p{margin:0 0 .75rem}button{font:inherit;cursor:pointer}input,textarea,select{font:inherit;color:inherit}
+#app{min-height:100vh;padding-bottom:calc(var(--nav-h) + env(safe-area-inset-bottom));max-width:1100px;margin:0 auto}
+.view{padding:16px;animation:fadeIn .2s ease}@keyframes fadeIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.55}}
+.topbar{position:sticky;top:0;z-index:50;background:var(--surface);border-bottom:1px solid var(--border);display:flex;align-items:center;gap:10px;padding:10px 16px;box-shadow:var(--shadow)}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;flex:1;min-width:0}.brand-logo{width:30px;height:30px;border-radius:8px;background:linear-gradient(135deg,var(--primary),#0d9488);display:flex;align-items:center;justify-content:center;color:#fff;font-size:16px;flex-shrink:0}.brand-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.icon-btn{background:transparent;border:1px solid var(--border);color:var(--text);width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.1rem}.icon-btn:active{transform:scale(.95)}
+.bottom-nav{position:fixed;bottom:0;left:0;right:0;height:var(--nav-h);z-index:100;background:var(--surface);border-top:1px solid var(--border);display:flex;justify-content:space-around;align-items:stretch;padding-bottom:env(safe-area-inset-bottom)}
+.nav-item{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:var(--muted);font-size:.68rem;font-weight:600;background:transparent;padding:6px 2px;text-decoration:none}.nav-item.active{color:var(--primary)}.nav-item .nav-ico{font-size:1.15rem;line-height:1}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow);margin-bottom:14px}.card-click{cursor:pointer;transition:.15s}.card-click:active{transform:scale(.99);border-color:var(--primary)}
+.card-title{font-weight:700;font-size:1rem;margin-bottom:.35rem}.card-sub{color:var(--muted);font-size:.85rem}
+.row{display:flex;gap:10px;align-items:center}.row-between{display:flex;justify-content:space-between;align-items:center;gap:10px}.flex-1{flex:1;min-width:0}.stack{display:flex;flex-direction:column;gap:10px}.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.progress{height:8px;background:var(--border);border-radius:99px;overflow:hidden;margin-top:8px}.progress>div{height:100%;background:linear-gradient(90deg,var(--primary),#14b8a6);border-radius:99px;transition:width .4s}
+.badge{display:inline-flex;align-items:center;padding:3px 9px;border-radius:99px;font-size:.7rem;font-weight:700;letter-spacing:.02em;text-transform:uppercase;white-space:nowrap}
+.badge-slo{background:#dcfce7;color:#166534;border:1px solid #86efac}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:11px 18px;border-radius:10px;border:1px solid transparent;font-weight:600;font-size:.92rem;background:var(--primary);color:#fff;transition:.15s}.btn:active{transform:scale(.97);background:var(--primary-dark)}.btn:disabled{opacity:.5;cursor:not-allowed;transform:none}.btn-secondary{background:var(--surface);border-color:var(--border);color:var(--text)}.btn-block{width:100%}.btn-sm{padding:7px 12px;font-size:.82rem;border-radius:8px}.btn-ghost{background:transparent;color:var(--text)}
+.stat{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:14px;text-align:center;box-shadow:var(--shadow)}.stat-num{font-size:1.6rem;font-weight:800;color:var(--primary);line-height:1.1}.stat-lbl{font-size:.72rem;color:var(--muted);margin-top:2px;font-weight:600;text-transform:uppercase;letter-spacing:.03em}
+.chapter-row{display:flex;align-items:center;gap:12px;padding:12px;border-radius:10px;background:var(--surface);border:1px solid var(--border);margin-bottom:8px;cursor:pointer}.chapter-row:active{border-color:var(--primary);background:var(--surface-2)}
+.chapter-num{width:36px;height:36px;border-radius:10px;background:var(--primary-soft);color:var(--primary-dark);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.9rem;flex-shrink:0}
+.quiz-head{position:sticky;top:56px;background:var(--bg);z-index:30;padding:8px 0 12px;margin-bottom:4px}.quiz-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:.82rem;color:var(--muted);font-weight:600;margin-bottom:8px}.quiz-timer{font-variant-numeric:tabular-nums;color:var(--danger);font-weight:800}.quiz-timer.warn{animation:pulse 1s infinite}
+.q-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);margin-bottom:14px}.q-text{font-size:1.02rem;font-weight:600;margin-bottom:14px;line-height:1.55}
+.opt{display:flex;align-items:flex-start;gap:10px;width:100%;text-align:left;padding:13px 14px;border-radius:10px;border:1.5px solid var(--border);background:var(--surface);margin-bottom:9px;font-size:.93rem;line-height:1.45;color:var(--text);transition:.12s}.opt:not(.disabled):active{border-color:var(--primary);background:var(--primary-soft)}
+.opt-letter{width:26px;height:26px;border-radius:7px;background:var(--surface-2);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.8rem;flex-shrink:0;color:var(--muted)}.opt.selected{border-color:var(--primary);background:var(--primary-soft)}.opt.selected .opt-letter{background:var(--primary);color:#fff}.opt.correct{border-color:var(--success);background:#d1fae5}.opt.correct .opt-letter{background:var(--success);color:#fff}.opt.wrong{border-color:var(--danger);background:#fee2e2}.opt.wrong .opt-letter{background:var(--danger);color:#fff}.opt.disabled{cursor:default}
+.explain{background:var(--surface-2);border-left:4px solid var(--primary);border-radius:8px;padding:12px 14px;margin-top:12px;font-size:.88rem;line-height:1.55;animation:fadeIn .25s}.explain-title{font-weight:700;margin-bottom:4px;color:var(--primary)}
+.qna-card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px;margin-bottom:12px;box-shadow:var(--shadow)}
+.qna-q{font-weight:700;margin-bottom:12px;font-size:.95rem;color:var(--text)}
+.qna-a{background:var(--surface-2);padding:12px;border-radius:8px;font-size:.9rem;line-height:1.6;color:var(--text);border-left:3px solid var(--primary);display:none;white-space:pre-wrap}
+.qna-a.show{display:block;animation:fadeIn .2s}
+.mt1{margin-top:8px}.mt2{margin-top:14px}.mt3{margin-top:20px}.mb0{margin-bottom:0}.mb1{margin-bottom:8px}.mb2{margin-bottom:14px}
+.text-muted{color:var(--muted)}.text-sm{font-size:.85rem}.text-xs{font-size:.75rem}.fw-700{font-weight:700}.center{text-align:center}.hidden{display:none!important}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><div class="brand-logo">🧬</div><div class="brand-name">Bio 100 Prep</div></div>
+  <button class="icon-btn" data-action="toggle-theme">🌙</button>
+</header>
+<main id="app">
+  <div class="view center mt3"><h2>Loading Database...</h2><p class="text-muted">If this takes too long, check your internet connection.</p></div>
+</main>
+<nav class="bottom-nav">
+  <a href="#dashboard" class="nav-item" data-nav="dashboard"><span class="nav-ico">🏠</span><span>Home</span></a>
+  <a href="#chapters" class="nav-item" data-nav="chapters"><span class="nav-ico">📚</span><span>Chapters</span></a>
+  <a href="#mock" class="nav-item" data-nav="mock"><span class="nav-ico">🏆</span><span>Board Mock</span></a>
+</nav>
+<div id="toast" style="position:fixed;bottom:80px;left:50%;transform:translateX(-50%) translateY(80px);background:#0f172a;color:#fff;padding:10px 18px;border-radius:99px;font-weight:600;font-size:.85rem;z-index:999;transition:transform .25s,opacity .25s;opacity:0;pointer-events:none;"></div>
+
+<script>
+"use strict";
+
+// We will load this from data.json
+let DB = {};
+const CHAPTERS = [
+  {id:'c1', num:1, name:'Digestive System of Man'},
+  {id:'c2', num:2, name:'Blood Circulatory System of Man'},
+  {id:'c3', num:3, name:'Respiratory System of Man'},
+  {id:'c4', num:4, name:'Urinary System of Man'},
+  {id:'c5', num:5, name:'Nervous System of Man'},
+  {id:'c6', num:6, name:'Endocrine System of Man'},
+  {id:'c7', num:7, name:'Skeletal System of Man'},
+  {id:'c8', num:8, name:'Thermoregulation, Homeostasis'},
+  {id:'c9', num:9, name:'Immunity'},
+  {id:'c10', num:10, name:'Biotechnology'},
+  {id:'c11', num:11, name:'Biostatistics and Data Handling'},
+  {id:'c12', num:12, name:'Structural Biology'},
+  {id:'c13', num:13, name:'Climate Change'},
+  {id:'c14', num:14, name:'Selected Topics'},
+  {id:'c15', num:15, name:'Pharmacological Drugs'}
+];
+
+const $=(s,c=document)=>c.querySelector(s);
+const $$=(s,c=document)=>Array.from(c.querySelectorAll(s));
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shuffle=a=>{const b=a.slice();for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]];}return b;};
+const fmtTime=s=>{s=Math.max(0,Math.floor(s));const m=Math.floor(s/60),r=s%60;return m+':'+r.toString().padStart(2,'0');};
+
+const state={
+  theme:localStorage.getItem('bio_theme')||'light',
+  progress:JSON.parse(localStorage.getItem('bio_prog')||'{}'),
+  tests:JSON.parse(localStorage.getItem('bio_tests')||'[]')
+};
+
+function toast(msg){const el=$('#toast');el.textContent=msg;el.style.opacity=1;el.style.transform='translateX(-50%) translateY(0)';setTimeout(()=>{el.style.opacity=0;el.style.transform='translateX(-50%) translateY(80px)';},2000);}
+function applyTheme(){document.documentElement.setAttribute('data-theme',state.theme);$('[data-action="toggle-theme"]').textContent=state.theme==='dark'?'☀️':'🌙';}
+function navigate(p){location.hash=p;}
+
+// FETCH DATA
+async function loadData() {
+  try {
+    // This looks for data.json in the SAME folder as index.html
+    // The '?v=' forces it not to use a cached version if you update it
+    const res = await fetch('data.json?v=' + Date.now());
+    if (!res.ok) throw new Error('Network error');
+    DB = await res.json();
+    render(); // Render app after data loads
+  } catch(e) {
+    console.error(e);
+    $('#app').innerHTML = '<div class="view text-center mt3"><h2>⚠️ Database Not Found</h2><p class="text-muted">Make sure <b>data.json</b> is in the same folder as this HTML file.</p><p class="text-xs text-muted">If using GitHub Pages, ensure the file is named exactly data.json and is public.</p></div>';
+  }
+}
+
+function render(){
+  const route=(location.hash||'#dashboard').replace('#','');
+  const parts=route.split('/');
+  $$('.nav-item').forEach(a=>a.classList.toggle('active',a.dataset.nav===(parts[0]||'dashboard')));
+  
+  const app=$('#app');
+  if(parts[0]==='dashboard'||!parts[0]) app.innerHTML=viewDashboard();
+  else if(parts[0]==='chapters') app.innerHTML=viewChapters();
+  else if(parts[0]==='chapter') app.innerHTML=viewChapter(parts[1]);
+  else if(parts[0]==='mcq'){ startMCQ(parts[1]); return; }
+  else if(parts[0]==='mock'){ startMock(); return; }
+  else app.innerHTML=viewDashboard();
+  window.scrollTo(0,0);
+}
+
+function viewDashboard(){
+  const totalChapters=CHAPTERS.length;
+  const doneChapters=Object.keys(state.progress).length;
+  return `
+  <div class="view">
+    <h1 class="mb1">🎯 Target: 100%</h1>
+    <p class="text-muted mb2">FBISE HSSC-II Biology Board Preparation. Past-paper style MCQs & Q-Bank.</p>
+    <div class="grid-2 mb3">
+      <div class="stat"><div class="stat-num">${doneChapters}/${totalChapters}</div><div class="stat-lbl">Chapters Studied</div></div>
+      <div class="stat"><div class="stat-num">${state.tests.length}</div><div class="stat-lbl">Tests Taken</div></div>
+    </div>
+    <h3 class="mb1">📖 Quick Access</h3>
+    <div class="card card-click" data-action="nav" data-path="chapters">
+      <div class="card-title">Go to Chapters</div>
+      <div class="card-sub">50 MCQs, 30 Shorts & Longs per chapter</div>
+    </div>
+    <div class="card card-click" data-action="nav" data-path="mock">
+      <div class="card-title">🏆 Full Board Mock Test</div>
+      <div class="card-sub">Timed MCQs from all chapters combined</div>
+    </div>
+  </div>`;
+}
+
+function viewChapters(){
+  return `
+  <div class="view">
+    <h1 class="mb1">Chapters</h1>
+    <p class="text-muted mb2">Select a chapter to access pre-loaded board material.</p>
+    <div class="stack">
+      ${CHAPTERS.map(c=>{
+        const isDone=state.progress[c.id];
+        const hasData = DB[c.id] && DB[c.id].mcqs && DB[c.id].mcqs.length > 0;
+        return `<div class="chapter-row ${isDone?'done':''}" data-action="nav" data-path="chapter/${c.id}">
+          <div class="chapter-num">${c.num}</div>
+          <div class="flex-1">
+            <div class="fw-700">${esc(c.name)}</div>
+            <div class="text-xs text-muted">${hasData ? DB[c.id].mcqs.length+' MCQs · '+DB[c.id].shorts.length+' Shorts · '+DB[c.id].longs.length+' Longs' : 'Content waiting to be added to data.json...'}</div>
+          </div>
+          <div class="text-muted">›</div>
+        </div>`;
+      }).join('')}
+    </div>
+  </div>`;
+}
+
+function viewChapter(cid){
+  const c=CHAPTERS.find(x=>x.id===cid);
+  if(!c) return `<div class="view">Chapter not found</div>`;
+  const data=DB[cid];
+  if(!data) return `<div class="view"><h1>${c.name}</h1><p>No data available for this chapter yet. Please add the JS object in the code.</p></div>`;
+  
+  return `
+  <div class="view">
+    <button class="btn btn-ghost btn-sm mb2" data-action="nav" data-path="chapters">← Chapters</button>
+    <h1 class="mb0">${esc(c.name)}</h1>
+    <p class="text-muted mb3">Pre-loaded Board Exam Material</p>
+    
+    <div class="card mb3">
+      <div class="card-title">📝 MCQs (${data.mcqs.length})</div>
+      <p class="text-sm text-muted mb2">Practice timed MCQs for this chapter.</p>
+      <button class="btn btn-block" data-action="start-mcq" data-id="${cid}">Start MCQ Test</button>
+    </div>
+    
+    <h3 class="mb1">Short Questions (${data.shorts.length})</h3>
+    <p class="text-xs text-muted mb2">Tap a question to reveal the answer.</p>
+    ${data.shorts.map((s,i)=>`
+      <div class="qna-card">
+        <div class="qna-q">${i+1}. ${esc(s.q)}</div>
+        <button class="btn btn-secondary btn-sm" data-action="toggle-ans" data-target="sa-${cid}-${i}">Show Answer</button>
+        <div class="qna-a" id="sa-${cid}-${i}">${esc(s.a)}</div>
+      </div>
+    `).join('')}
+    
+    <h3 class="mt3 mb1">Long Questions (${data.longs.length})</h3>
+    <p class="text-xs text-muted mb2">Detailed board-style answers.</p>
+    ${data.longs.map((s,i)=>`
+      <div class="qna-card">
+        <div class="qna-q">${i+1}. ${esc(s.q)}</div>
+        <button class="btn btn-secondary btn-sm" data-action="toggle-ans" data-target="la-${cid}-${i}">Show Answer</button>
+        <div class="qna-a" id="la-${cid}-${i}">${esc(s.a)}</div>
+      </div>
+    `).join('')}
+  </div>`;
+}
+
+let quizSession=null;
+function startMCQ(cid){
+  const data=DB[cid];
+  if(!data||!data.mcqs.length){toast('No MCQs');return navigate('chapter/'+cid);}
+  quizSession={ mode:'test', title:CHAPTERS.find(x=>x.id===cid).name, chapterId:cid, questions:shuffle(data.mcqs), index:0, answers:new Array(data.mcqs.length).fill(null), revealed:new Array(data.mcqs.length).fill(false), remaining:data.mcqs.length*60, timerId:null, finished:false };
+  quizSession.timerId=setInterval(()=>{ if(!quizSession||quizSession.finished)return; quizSession.remaining--; updateTimer(); if(quizSession.remaining<=0)finishQuiz(true); },1000);
+  renderQuiz();
+}
+function startMock(){
+  let allQs=[];
+  CHAPTERS.forEach(c=>{ if(DB[c.id] && DB[c.id].mcqs) DB[c.id].mcqs.forEach(q=>allQs.push({...q, chapterId:c.id})); });
+  if(allQs.length<10){toast('Not enough questions in bank yet.');return;}
+  allQs=shuffle(allQs).slice(0,50);
+  quizSession={ mode:'test', title:'Full Board Mock', chapterId:null, questions:allQs, index:0, answers:new Array(allQs.length).fill(null), revealed:new Array(allQs.length).fill(false), remaining:50*60, timerId:null, finished:false };
+  quizSession.timerId=setInterval(()=>{ if(!quizSession||quizSession.finished)return; quizSession.remaining--; updateTimer(); if(quizSession.remaining<=0)finishQuiz(true); },1000);
+  renderQuiz();
+}
+
+function renderQuiz(){
+  const qs=quizSession; if(!qs)return;
+  const q=qs.questions[qs.index]; const chosen=qs.answers[qs.index]; const revealed=qs.revealed[qs.index]; const isLast=qs.index===qs.questions.length-1;
+  
+  $('#app').innerHTML=`
+  <div class="view">
+    <div class="quiz-head">
+      <div class="quiz-meta">
+        <button class="btn btn-ghost btn-sm" data-action="quit-quiz">← Exit</button>
+        <div>Q ${qs.index+1} / ${qs.questions.length}</div>
+        <div class="quiz-timer" id="timer">⏱️ ${fmtTime(qs.remaining)}</div>
+      </div>
+    </div>
+    <div class="q-card">
+      <div class="q-text">${esc(q.q)}</div>
+      <div>
+        ${q.o.map((opt,i)=>{
+          let cls='opt';
+          if(revealed){ if(i===q.c)cls+=' correct disabled'; else if(i===chosen)cls+=' wrong disabled'; else cls+=' disabled'; }
+          else if(i===chosen)cls+=' selected';
+          return `<button class="${cls}" data-action="choose-opt" data-opt="${i}" ${revealed?'disabled':''}><span class="opt-letter">${String.fromCharCode(65+i)}</span><span class="flex-1">${esc(opt)}</span></button>`;
+        }).join('')}
+      </div>
+      ${revealed?`<div class="explain"><div class="explain-title">💡 Explanation</div><div>${esc(q.e||'')}</div></div>`:''}
+    </div>
+    <div class="row-between">
+      <button class="btn btn-secondary" data-action="prev-q" ${qs.index===0?'disabled':''}>← Prev</button>
+      ${revealed?(isLast?`<button class="btn btn-success" data-action="finish-quiz">Finish</button>`:`<button class="btn" data-action="next-q">Next →</button>`):(chosen!==null?`<button class="btn" data-action="submit-answer">Submit</button>`:`<button class="btn" data-action="submit-answer" disabled>Submit</button>`)}
+    </div>
+  </div>`;
+}
+function updateTimer(){ const el=$('#timer'); if(!el||!quizSession)return; el.textContent='⏱️ '+fmtTime(quizSession.remaining); if(quizSession.remaining<=30)el.classList.add('warn'); }
+function finishQuiz(auto){
+  if(!quizSession||quizSession.finished)return;
+  quizSession.finished=true; clearInterval(quizSession.timerId);
+  let score=0; quizSession.questions.forEach((q,i)=>{ if(quizSession.answers[i]===q.c)score++; });
+  state.tests.push({id:Date.now(),title:quizSession.title,score,total:quizSession.questions.length,date:new Date().toISOString()});
+  localStorage.setItem('bio_tests',JSON.stringify(state.tests));
+  if(quizSession.chapterId){ state.progress[quizSession.chapterId]=true; localStorage.setItem('bio_prog',JSON.stringify(state.progress)); }
+  const pct=Math.round(100*score/quizSession.questions.length);
+  $('#app').innerHTML=`<div class="view text-center mt3"><h1 class="${pct>=50?'':'text-muted'}">${pct}%</h1><h3>You scored ${score} out of ${quizSession.questions.length}</h3><button class="btn mt3" data-action="nav" data-path="dashboard">Back to Dashboard</button></div>`;
+  quizSession=null;
+}
+
+document.addEventListener('click',e=>{
+  const el=e.target.closest('[data-action]'); if(!el)return; const a=el.dataset.action;
+  if(a==='toggle-theme'){ state.theme=state.theme==='dark'?'light':'dark'; localStorage.setItem('bio_theme',state.theme); applyTheme(); return; }
+  if(a==='nav'){ navigate(el.dataset.path); return; }
+  if(a==='start-mcq'){ navigate('mcq/'+el.dataset.id); return; }
+  if(a==='toggle-ans'){ const d=$('#'+el.dataset.target); if(d){ d.classList.toggle('show'); el.textContent=d.classList.contains('show')?'Hide Answer':'Show Answer'; } return; }
+  if(a==='choose-opt'){ const i=parseInt(el.dataset.opt); if(quizSession && !quizSession.revealed[quizSession.index]){ quizSession.answers[quizSession.index]=i; renderQuiz(); } return; }
+  if(a==='submit-answer'){ if(quizSession && quizSession.answers[quizSession.index]!==null){ quizSession.revealed[quizSession.index]=true; renderQuiz(); } return; }
+  if(a==='next-q'){ if(quizSession && quizSession.index<quizSession.questions.length-1){ quizSession.index++; renderQuiz(); } return; }
+  if(a==='prev-q'){ if(quizSession && quizSession.index>0){ quizSession.index--; renderQuiz(); } return; }
+  if(a==='finish-quiz'){ finishQuiz(false); return; }
+  if(a==='quit-quiz'){ if(quizSession)clearInterval(quizSession.timerId); quizSession=null; navigate('dashboard'); return; }
+});
+
+window.addEventListener('hashchange',render);
+window.addEventListener('DOMContentLoaded',()=>{ 
+  applyTheme(); 
+  if(!location.hash)location.hash='#dashboard'; 
+  loadData(); // Trigger data fetch
+});
+</script>
+</body>
+</html>
