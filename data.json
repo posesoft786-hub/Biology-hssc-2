@@ -213,9 +213,8 @@
       {
         "q": "Describe the lymphatic system, its components, and its main functions.",
         "a": "1. INTRODUCTION:\nThe lymphatic system consists of lymph, lymphatic vessels, lymph nodes, spleen, thymus, and tonsils.\n\n2. COMPONENTS AND FUNCTIONS:\n- **Fluid Balance:** It collects excess interstitial fluid and returns it to the bloodstream via lymph ducts, preventing tissue swelling.\n- **Fat Absorption:** Lacteals in the small intestine absorb digested fats and transport them to the blood.\n- **Immunity:** Lymph nodes filter lymph and trap pathogens. Lymphocytes and macrophages within the nodes and spleen defend the body against infections.\n[Diagram: Draw a lymph node with afferent and efferent vessels, and the lymphatic system overview.]\n\n3. CONCLUSION:\nThe lymphatic system is essential for fluid balance, fat absorption, and immune defense."
-      }
-    ]
-  }
+    }
+  ]
 },
   "c3": {
     "mcqs": [
@@ -324,3 +323,4 @@
       }
     ]
   }
+}
