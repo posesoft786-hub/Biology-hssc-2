@@ -108,4 +108,113 @@
       }
     ]
   }
-}
+},
+
+  "c2": {
+    "mcqs": [
+      {"q":"The human heart is located in the thoracic cavity between the lungs in a space called the:","o":["Pleural cavity","Mediastinum","Pericardial cavity","Diaphragm"],"c":1,"e":"The heart is located in the mediastinum, the central compartment of the thoracic cavity."},
+      {"q":"The double-layered membrane that encloses and protects the heart is the:","o":["Pleura","Peritoneum","Pericardium","Endocardium"],"c":2,"e":"The pericardium is the sac that surrounds the heart, reducing friction during beating."},
+      {"q":"Which chamber of the heart has the thickest muscular wall?","o":["Right Atrium","Left Atrium","Right Ventricle","Left Ventricle"],"c":3,"e":"The left ventricle has the thickest wall because it pumps blood to the entire body against high resistance."},
+      {"q":"The valve between the right atrium and right ventricle is the:","o":["Bicuspid valve","Tricuspid valve","Aortic valve","Pulmonary valve"],"c":1,"e":"The tricuspid valve has three flaps and prevents backflow into the right atrium."},
+      {"q":"The bicuspid (mitral) valve is located between the:","o":["Right atrium and right ventricle","Left atrium and left ventricle","Right ventricle and pulmonary artery","Left ventricle and aorta"],"c":1,"e":"The bicuspid valve separates the left atrium from the left ventricle."},
+      {"q":"Which blood vessel carries deoxygenated blood from the heart to the lungs?","o":["Pulmonary vein","Pulmonary artery","Aorta","Vena cava"],"c":1,"e":"The pulmonary artery is unique as it is the only artery carrying deoxygenated blood."},
+      {"q":"The pacemaker of the heart is the:","o":["AV node","SA node","Purkinje fibers","Bundle of His"],"c":1,"e":"The Sinoatrial (SA) node generates electrical impulses that set the heart's rhythm."},
+      {"q":"The SA node is located in the:","o":["Right atrium","Left atrium","Right ventricle","Interventricular septum"],"c":0,"e":"The SA node is located in the upper wall of the right atrium."},
+      {"q":"The AV node delays the electrical impulse to allow the:","o":["Ventricles to relax","Atria to empty completely into the ventricles","Lungs to oxygenate blood","Valves to close"],"c":1,"e":"The delay ensures the atria finish contracting before the ventricles contract."},
+      {"q":"Which structure conducts impulses rapidly to the ventricular muscles?","o":["Purkinje fibers","Chordae tendineae","Papillary muscles","SA node"],"c":0,"e":"Purkinje fibers spread the electrical impulse through the ventricular walls, causing contraction."},
+      {"q":"An Electrocardiogram (ECG) records the:","o":["Blood pressure","Electrical activity of the heart","Oxygen levels in blood","Heart murmurs"],"c":1,"e":"An ECG uses electrodes to record the electrical signals of the heart."},
+      {"q":"The phase of the cardiac cycle where the heart relaxes is called:","o":["Systole","Diastole","Contraction","Fibrillation"],"c":1,"e":"Diastole is the relaxation phase where chambers fill with blood."},
+      {"q":"Which blood vessels have the thickest walls and carry blood away from the heart?","o":["Veins","Arteries","Capillaries","Venules"],"c":1,"e":"Arteries have thick, muscular, elastic walls to withstand high pressure."},
+      {"q":"Valves are present in which type of blood vessels?","o":["Arteries","Veins","Capillaries","Arterioles"],"c":1,"e":"Veins have valves to prevent the backflow of blood against gravity."},
+      {"q":"Exchange of gases and nutrients occurs in the:","o":["Arteries","Veins","Capillaries","Aorta"],"c":2,"e":"Capillaries have thin walls (one cell thick) to allow rapid diffusion."},
+      {"q":"The narrowing of blood vessels is called:","o":["Vasodilation","Vasoconstriction","Atherosclerosis","Angioplasty"],"c":1,"e":"Vasoconstriction decreases the diameter of blood vessels, increasing blood pressure."},
+      {"q":"The widening of blood vessels is called:","o":["Vasodilation","Vasoconstriction","Thrombosis","Embolism"],"c":0,"e":"Vasodilation increases blood flow and lowers blood pressure."},
+      {"q":"Pre-capillary sphincters regulate blood flow into the:","o":["Arteries","Capillary beds","Venules","Heart"],"c":1,"e":"These sphincters control which capillary beds receive blood based on tissue needs."},
+      {"q":"Blood flows from the right ventricle to the lungs via the:","o":["Pulmonary vein","Pulmonary artery","Aorta","Systemic circuit"],"c":1,"e":"The pulmonary circuit carries deoxygenated blood to the lungs for oxygenation."},
+      {"q":"The hepatic portal vein carries blood from the intestines to the:","o":["Heart","Kidneys","Liver","Lungs"],"c":2,"e":"The hepatic portal system transports nutrient-rich blood to the liver for processing."},
+      {"q":"Blood pressure is highest in the:","o":["Arteries","Capillaries","Veins","Atria"],"c":0,"e":"Arteries experience the highest pressure as blood is pumped directly from the heart."},
+      {"q":"The pressure during ventricular contraction is called:","o":["Diastolic pressure","Systolic pressure","Pulse pressure","Osmotic pressure"],"c":1,"e":"Systolic pressure is the peak pressure in the arteries during heart contraction."},
+      {"q":"Normal resting blood pressure is approximately:","o":["120/80 mmHg","80/120 mmHg","140/100 mmHg","100/60 mmHg"],"c":0,"e":"120 (systolic) over 80 (diastolic) is considered a healthy blood pressure."},
+      {"q":"Baroreceptors are specialized pressure receptors located in the:","o":["Heart and lungs","Carotid artery and aorta","Kidneys and liver","Capillaries"],"c":1,"e":"Baroreceptors detect changes in blood pressure and send signals to the brain."},
+      {"q":"A blood clot that remains in the place where it formed is called a:","o":["Embolus","Thrombus","Plaque","Aneurysm"],"c":1,"e":"A thrombus is stationary, while an embolus breaks off and travels through the bloodstream."},
+      {"q":"Atherosclerosis is caused by the buildup of:","o":["Blood clots","Plaque (fat and cholesterol)","Calcium deposits","Fibrin"],"c":1,"e":"Plaque narrows arteries and restricts blood flow, leading to cardiovascular issues."},
+      {"q":"The hardening and loss of elasticity of arteries is called:","o":["Atherosclerosis","Arteriosclerosis","Thrombosis","Varicose veins"],"c":1,"e":"Arteriosclerosis refers to the stiffening of the arterial walls."},
+      {"q":"Chest pain caused by reduced blood flow to the heart muscle is called:","o":["Heart attack","Angina pectoris","Heart failure","Stroke"],"c":1,"e":"Angina is a symptom of coronary artery disease, typically triggered by exertion."},
+      {"q":"A complete blockage of a coronary artery leading to tissue death is called:","o":["Angina","Myocardial infarction (Heart attack)","Heart failure","Atherosclerosis"],"c":1,"e":"Myocardial infarction occurs when heart muscle tissue dies due to lack of oxygen."},
+      {"q":"The surgical procedure to bypass a blocked coronary artery using a vein is called:","o":["Angioplasty","Coronary bypass surgery","Open-heart surgery","Stent placement"],"c":1,"e":"Coronary bypass uses a healthy blood vessel from elsewhere to reroute blood around the blockage."},
+      {"q":"Angiography is a procedure used to:","o":["Measure blood pressure","Visualize blood vessels using dye","Repair heart valves","Shock the heart"],"c":1,"e":"Angiography uses X-rays and a contrast dye to see the inside of blood vessels."},
+      {"q":"High blood pressure is medically termed:","o":["Hypotension","Hypertension","Tachycardia","Bradycardia"],"c":1,"e":"Hypertension is the persistent elevation of arterial blood pressure."},
+      {"q":"Fluid that surrounds and bathes tissue cells is called:","o":["Blood plasma","Interstitial fluid","Lymph","Cytoplasm"],"c":1,"e":"Interstitial fluid is derived from blood plasma and supplies nutrients to cells."},
+      {"q":"Lymphatic vessels contain a fluid called:","o":["Plasma","Serum","Lymph","Interstitial fluid"],"c":2,"e":"Lymph is a clear fluid derived from interstitial fluid that is returned to the blood."},
+      {"q":"Which of the following is a function of the lymphatic system?","o":["Pumping blood","Transporting oxygen","Returning excess fluid to the blood","Producing red blood cells"],"c":2,"e":"The lymphatic system drains excess interstitial fluid and returns it to the cardiovascular system."},
+      {"q":"The smallest lymph vessels are called:","o":["Lymph ducts","Lymph capillaries","Lymph nodes","Lacteals"],"c":1,"e":"Lymph capillaries are blind-ended tubes that collect excess fluid from tissues."},
+      {"q":"Lymph nodes are important because they:","o":["Produce lymph","Filter lymph and trap pathogens","Pump lymph","Store fat"],"c":1,"e":"Lymph nodes contain lymphocytes and macrophages that help fight infection."},
+      {"q":"The spleen is an organ that:","o":["Digests food","Produces bile","Filters blood and contains lymphoid tissue","Stores urine"],"c":2,"e":"The spleen acts as a blood filter and is a site of lymphocyte production."},
+      {"q":"Which chamber receives oxygenated blood from the lungs?","o":["Right atrium","Right ventricle","Left atrium","Left ventricle"],"c":2,"e":"The pulmonary veins bring oxygenated blood to the left atrium."},
+      {"q":"The valve between the left ventricle and the aorta is the:","o":["Tricuspid valve","Bicuspid valve","Aortic semilunar valve","Pulmonary semilunar valve"],"c":2,"e":"The aortic valve prevents backflow of blood from the aorta into the left ventricle."},
+      {"q":"Heart sounds are mainly caused by:","o":["Blood flowing through arteries","Valves closing","Atria contracting","Electrical impulses"],"c":1,"e":"The 'lub-dub' sounds are caused by the closure of heart valves."},
+      {"q":"The sinoatrial node acts as the:","o":["Backup pacemaker","Primary pacemaker","Blood pressure regulator","Valve controller"],"c":1,"e":"The SA node generates impulses spontaneously, initiating each heartbeat."},
+      {"q":"Which type of blood vessel has a one-cell-thick wall?","o":["Artery","Arteriole","Capillary","Vein"],"c":2,"e":"Capillaries have thin endothelial walls to facilitate exchange."},
+      {"q":"Blood pressure is measured using a device called a:","o":["Stethoscope","Thermometer","Sphygmomanometer","ECG machine"],"c":2,"e":"A sphygmomanometer measures systolic and diastolic pressures."},
+      {"q":"The renal circulation supplies blood to the:","o":["Heart","Kidneys","Brain","Liver"],"c":1,"e":"Renal arteries and veins are responsible for blood flow to and from the kidneys."},
+      {"q":"Coronary circulation refers to the blood supply to the:","o":["Lungs","Heart muscle","Brain","Liver"],"c":1,"e":"Coronary arteries supply oxygenated blood to the heart muscle itself."},
+      {"q":"A heart attack occurs when there is a blockage in the:","o":["Coronary arteries","Pulmonary veins","Systemic circuit","Lymphatic vessels"],"c":0,"e":"Blockage of coronary arteries deprives heart muscle of oxygen, causing a heart attack."},
+      {"q":"Which lifestyle change helps prevent hypertension?","o":["Smoking","High salt intake","Regular exercise","Chronic stress"],"c":2,"e":"Exercise, a healthy diet, and weight management significantly reduce the risk of hypertension."},
+      {"q":"A pulse is typically felt at the:","o":["Femoral vein","Radial artery at the wrist","Capillaries","Lymph node"],"c":1,"e":"The radial artery is commonly used to check heart rate via the pulse."},
+      {"q":"Lymph returns to the circulatory system via:","o":["Arteries","Veins in the upper chest","Capillaries","The heart directly"],"c":1,"e":"Lymph ducts empty into the subclavian veins near the heart."}
+    ],
+    "shorts": [
+      {"q":"Define the pericardium.","a":"The pericardium is the double-layered sac that encloses the heart, protects it, and reduces friction during heartbeats."},
+      {"q":"What is the function of the tricuspid valve?","a":"It prevents the backflow of blood from the right ventricle into the right atrium during ventricular contraction."},
+      {"q":"Why is the left ventricular wall thicker than the right?","a":"The left ventricle pumps blood to the entire body (systemic circulation), requiring more force, whereas the right ventricle only pumps to the nearby lungs."},
+      {"q":"Define systole and diastole.","a":"Systole is the contraction phase of the heart chambers, while diastole is the relaxation phase."},
+      {"q":"What is the role of the SA node?","a":"The SA node, or pacemaker, generates electrical impulses that initiate and regulate the rhythm of the heartbeat."},
+      {"q":"What is the function of an ECG?","a":"An Electrocardiogram records the electrical activity of the heart to detect abnormalities in heart rhythm or structure."},
+      {"q":"Differentiate between arteries and veins.","a":"Arteries carry blood away from the heart under high pressure, have thick walls, and no valves. Veins carry blood toward the heart under low pressure, have thinner walls, and contain valves."},
+      {"q":"What is vasoconstriction?","a":"It is the narrowing of blood vessels, particularly arterioles, which increases blood pressure and reduces blood flow to tissues."},
+      {"q":"Define blood pressure.","a":"Blood pressure is the pressure exerted by circulating blood upon the walls of blood vessels."},
+      {"q":"What are baroreceptors?","a":"Baroreceptors are pressure-sensitive sensory receptors located in the carotid arteries and aorta that help regulate blood pressure."},
+      {"q":"Differentiate between a thrombus and an embolus.","a":"A thrombus is a blood clot that forms and remains attached to the vessel wall, whereas an embolus is a clot or debris that breaks off and travels through the bloodstream."},
+      {"q":"What is atherosclerosis?","a":"Atherosclerosis is the buildup of fats, cholesterol, and other substances (plaque) on the artery walls, which can restrict blood flow."},
+      {"q":"Define angina pectoris.","a":"Angina pectoris is severe chest pain caused by reduced blood flow to the heart muscle, often triggered by exertion or stress."},
+      {"q":"What is a myocardial infarction?","a":"A myocardial infarction (heart attack) occurs when a coronary artery is blocked, causing the death of heart muscle tissue due to lack of oxygen."},
+      {"q":"State the principle of angiography.","a":"Angiography uses X-rays and a radiopaque contrast dye to visualize the inside of blood vessels and identify blockages."},
+      {"q":"Define hypertension.","a":"Hypertension is a chronic condition of persistently elevated arterial blood pressure, typically above 140/90 mmHg."},
+      {"q":"What is the function of interstitial fluid?","a":"Interstitial fluid bathes and surrounds tissue cells, providing them with nutrients and a medium for waste removal."},
+      {"q":"What is lymph?","a":"Lymph is a clear fluid derived from interstitial fluid that is collected by the lymphatic vessels and returned to the blood."},
+      {"q":"List the primary function of lymph nodes.","a":"Lymph nodes filter lymph, trapping bacteria, viruses, and other foreign substances, and contain immune cells to fight infection."},
+      {"q":"Describe the function of the spleen.","a":"The spleen filters blood, removes old red blood cells, and contains lymphoid tissue involved in immune responses."},
+      {"q":"What is the pulmonary circuit?","a":"The pulmonary circuit carries deoxygenated blood from the right ventricle to the lungs and returns oxygenated blood to the left atrium."},
+      {"q":"What is systemic circulation?","a":"Systemic circulation carries oxygenated blood from the left ventricle to the body tissues and returns deoxygenated blood to the right atrium."},
+      {"q":"What is the function of the AV node?","a":"The AV node delays the electrical impulse from the SA node to allow the atria to contract and fill the ventricles before they contract."},
+      {"q":"Define coronary circulation.","a":"Coronary circulation is the movement of blood through the vessels that supply the heart muscle with oxygen and nutrients."},
+      {"q":"What is the significance of the hepatic portal vein?","a":"It carries nutrient-rich blood from the digestive organs to the liver for processing, storage, and detoxification."},
+      {"q":"What are capillaries?","a":"Capillaries are microscopic blood vessels with thin walls where the exchange of gases, nutrients, and waste products occurs between blood and tissue cells."},
+      {"q":"What is an aneurysm?","a":"An aneurysm is a balloon-like bulge in a weakened section of a blood vessel wall, which can burst and cause severe bleeding."},
+      {"q":"What is the function of pre-capillary sphincters?","a":"They regulate blood flow into capillary beds based on the metabolic needs of the surrounding tissues."},
+      {"q":"What are the symptoms of a heart attack?","a":"Symptoms include chest pain or pressure, shortness of breath, nausea, lightheadedness, and pain radiating to the arm, jaw, or back."},
+      {"q":"What is the role of the lymphatic system in immunity?","a":"The lymphatic system produces and transports lymphocytes (white blood cells) that defend the body against pathogens."}
+    ],
+    "longs": [
+      {
+        "q": "Describe the structure of the human heart and trace the flow of blood through it.",
+        "a": "1. INTRODUCTION:\nThe human heart is a four-chambered, muscular organ enclosed by the pericardium. It acts as a double pump, driving blood through the pulmonary and systemic circuits.\n\n2. STRUCTURE:\n- **Chambers:** Two upper atria (receive blood) and two lower ventricles (pump blood). The left ventricle has the thickest wall.\n- **Valves:** Tricuspid, bicuspid (mitral), pulmonary, and aortic valves ensure one-way blood flow.\n[Diagram: Draw a cross-section of the heart. Label Right Atrium, Right Ventricle, Left Atrium, Left Ventricle, Tricuspid Valve, Bicuspid Valve, Aorta, Pulmonary Artery, Pulmonary Vein, and Vena Cava.]\n\n3. BLOOD FLOW:\n- **Pulmonary Circuit:** Deoxygenated blood enters the right atrium from the vena cava. It passes through the tricuspid valve into the right ventricle. The right ventricle pumps it through the pulmonary valve into the pulmonary artery to the lungs.\n- **Systemic Circuit:** Oxygenated blood returns from the lungs via the pulmonary veins to the left atrium. It flows through the bicuspid valve into the left ventricle. The left ventricle pumps it through the aortic valve into the aorta to the rest of the body.\n\n4. CONCLUSION:\nThe structure of the heart ensures complete separation of oxygenated and deoxygenated blood, allowing for efficient oxygen delivery to tissues."
+      },
+      {
+        "q": "Explain the cardiac cycle and the regulation of the heartbeat.",
+        "a": "1. INTRODUCTION:\nThe cardiac cycle consists of alternating periods of contraction (systole) and relaxation (diastole) in one complete heartbeat.\n\n2. CARDIAC CYCLE:\n- **Atrial Systole:** Atria contract, pushing blood into the ventricles.\n- **Ventricular Systole:** Ventricles contract, pumping blood into the aorta and pulmonary artery. Valves close to prevent backflow.\n- **Diastole:** The heart relaxes, and chambers fill with blood.\n\n3. REGULATION:\nThe heartbeat is myogenic, initiated by the **SA node (pacemaker)** in the right atrium. The electrical impulse spreads through the atria, reaches the **AV node** (which delays it slightly), and then travels down the **Bundle of His and Purkinje fibers** to the ventricles, causing them to contract.\n[Diagram: Draw the electrical conduction system of the heart. Label SA node, AV node, Bundle of His, and Purkinje fibers.]\n\n4. CONCLUSION:\nThe cardiac cycle is a precisely timed sequence regulated by the heart's internal electrical system, ensuring efficient blood pumping."
+      },
+      {
+        "q": "Describe the structure and function of arteries, veins, and capillaries.",
+        "a": "1. ARTERIES:\nCarry blood away from the heart. They have thick, elastic, and muscular walls to withstand high pressure. They lack valves. (Exception: pulmonary artery carries deoxygenated blood).\n\n2. VEINS:\nCarry blood toward the heart. They have thinner walls and lower pressure. They contain valves to prevent backflow. (Exception: pulmonary vein carries oxygenated blood).\n\n3. CAPILLARIES:\nMicroscopic vessels, one cell thick, connecting arterioles and venules. Their thin walls allow for the rapid exchange of gases, nutrients, and wastes between blood and tissues.\n[Diagram: Draw cross-sections of an artery (thick wall), a vein (thin wall with valve), and a capillary (one cell thick).]\n\n4. CONCLUSION:\nEach type of blood vessel is structurally adapted for its specific function in the circulatory system."
+      },
+      {
+        "q": "Explain how blood pressure is regulated in the human body.",
+        "a": "1. INTRODUCTION:\nBlood pressure is the force exerted by blood against vessel walls. It is regulated by nervous and hormonal mechanisms.\n\n2. MECHANISM:\n- **Baroreceptors** in the carotid arteries and aorta detect changes in pressure and send signals to the cardiovascular center in the medulla oblongata.\n- If pressure drops, sympathetic stimulation causes vasoconstriction and increased heart rate to raise it.\n- If pressure rises, parasympathetic stimulation slows the heart and causes vasodilation.\n- **Hormones** like adrenaline and aldosterone also play a role in maintaining blood volume and vessel tone.\n\n3. CONCLUSION:\nBlood pressure regulation is a complex homeostatic mechanism involving the nervous system, hormones, and the heart."
+      },
+      {
+        "q": "Describe the lymphatic system, its components, and its main functions.",
+        "a": "1. INTRODUCTION:\nThe lymphatic system consists of lymph, lymphatic vessels, lymph nodes, spleen, thymus, and tonsils.\n\n2. COMPONENTS AND FUNCTIONS:\n- **Fluid Balance:** It collects excess interstitial fluid and returns it to the bloodstream via lymph ducts, preventing tissue swelling.\n- **Fat Absorption:** Lacteals in the small intestine absorb digested fats and transport them to the blood.\n- **Immunity:** Lymph nodes filter lymph and trap pathogens. Lymphocytes and macrophages within the nodes and spleen defend the body against infections.\n[Diagram: Draw a lymph node with afferent and efferent vessels, and the lymphatic system overview.]\n\n3. CONCLUSION:\nThe lymphatic system is essential for fluid balance, fat absorption, and immune defense."
+      }
+    ]
+  }
